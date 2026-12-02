@@ -50,6 +50,14 @@
 
 ---
 
+## 🚀 Projects
+
+| Project | Description | Tech | Link |
+|---|---|---|---|
+| **PhotoSpectra for PhotoPrism** | iOS app that backs up iPhone photos to a self-hosted PhotoPrism server, skipping duplicates | iOS, PhotoPrism, WebDAV, SHA-1 | [Website](https://www.photo-spectra.com/) |
+| **MultiClientOPC** | Desktop client for reading industrial data from Modbus, OPC DA and OPC UA sources, saving it to JSON or XML | .NET, WPF, EasyModbus, OPC UA | [GitHub](https://github.com/fdbhub/MultiClientOPC) |
+
+---
 ## 🌍 Languages
 
 - 🇮🇹 Italian: **C2**
