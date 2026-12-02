@@ -61,8 +61,8 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fdbhub&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fdbhub&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://komarev.com/ghpvc/?username=fdbhub&style=for-the-badge&label=Profile+views&color=512BD4" alt="Profile views" />
+  <a href="https://github.com/fdbhub?tab=followers"><img src="https://img.shields.io/github/followers/fdbhub?style=for-the-badge&label=Followers&color=512BD4&logo=github&logoColor=white" alt="Followers" /></a>
 </p>
 
 ---
